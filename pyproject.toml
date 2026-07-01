@@ -1,0 +1,18 @@
+[project]
+name = "krea-seed-variance-enhancer"
+description = "Adds seed-dependent noise to text conditioning to increase output diversity for Krea 2 Turbo (port of SeedVarianceEnhancer v2.2)."
+version = "1.1.1"
+license = { file = "LICENSE" }
+# Krea 2 Turbo / ComfyUI ship their own torch; no extra pip deps are required.
+dependencies = []
+
+[project.urls]
+# Change this to YOUR repository once created.
+Repository = "https://github.com/Kawaharu3/KreaSeedVarianceEnhancer"
+
+[tool.comfy]
+# Get this from https://registry.comfy.org after creating a publisher.
+PublisherId = "YOUR_PUBLISHER_ID"
+DisplayName = "Seed Variance Enhancer - Krea 2 Turbo"
+# Optional: an icon URL shown in the registry / Manager.
+# Icon = "https://raw.githubusercontent.com/Kawaharu3/KreaSeedVarianceEnhancer/main/icon.png"
